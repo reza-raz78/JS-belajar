@@ -1,0 +1,5 @@
+Belajar Javascript
+- JS belajar dengan tambahan aplikasi Git selama belajar
+- Konsisten dengan Git dan GitHub
+- Membangkitkan fitur AI CoPilot dengan bantuan GitHub
+- Diskus dengan GitHub
