@@ -3,3 +3,6 @@ Belajar Javascript
 - Konsisten dengan Git dan GitHub
 - Membangkitkan fitur AI CoPilot dengan bantuan GitHub
 - Diskus dengan GitHub
+
+Materi JS-DOM
+Manipulation Method
